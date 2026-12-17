@@ -255,7 +255,7 @@
       <div class="login-error" id="loginError"></div>
       <button type="submit" class="login-btn">Sign In</button>
     </form>
-    <div class="login-foot">Caravan Campaign Impact &nbsp;·&nbsp; Test &amp; Procedure &nbsp;·&nbsp; Projected vs Achieved &nbsp;·&nbsp; Department Census</div>
+    <div class="login-foot">Sales Growth &nbsp;·&nbsp; Test &amp; Procedure &nbsp;·&nbsp; Projected vs Achieved &nbsp;·&nbsp; Department Census</div>
   </div>
 </div>
 
@@ -263,140 +263,114 @@
 
   <!-- HEADER -->
   <div class="header">
-    <div class="kicker"><span class="dot"></span> Campaign Impact Report · Gross Billing</div>
-    <h1>Caravan Activation — Did It Move the Needle?</h1>
-    <p class="sub">A before-and-after look at AKIJ Mediplex's daily gross billing around the Caravan Activation launch on 18 August 2026.</p>
+    <div class="kicker"><span class="dot"></span> Sales Growth Report · Gross Billing</div>
+    <h1>AKIJ Mediplex — From Launch to Scale</h1>
+    <p class="sub">Six months of gross-billing growth — June to December 2026 — with the Caravan Activation (18 Aug) as the key inflection point on the way up.</p>
     <div class="badges">
-      <span class="badge">Period: <b>1 – 31 Aug 2026</b></span>
-      <span class="badge">Campaign launch: <b>18 Aug 2026</b></span>
+      <span class="badge">Period: <b>10 Jun – 14 Dec 2026</b></span>
+      <span class="badge">Caravan launch: <b>18 Aug 2026</b></span>
     </div>
   </div>
 
   <!-- EXEC SUMMARY -->
   <div class="exec">
     <div class="label">Executive Summary</div>
-    <p>The Caravan Activation delivered an <b>immediate, measurable lift</b>. The moment the campaign hit the road (18 Aug), average daily gross billing jumped <b>+45.7%</b> — from <b>BDT 51,499</b> to <b>BDT 75,053</b> per day — driven by both <b>more patients</b> (+30.3% daily invoices) and <b>higher average spend</b> (+11.8%). Across the 14-day campaign window, this translates to an estimated <b>BDT 3.30 Lakh in incremental gross billing</b> versus the pre-campaign run-rate.</p>
+    <p>AKIJ Mediplex has grown gross billing roughly <b>19× in six months</b> — from <b>BDT 3.53 Lakh</b> in June (launch month, 19 days) to a peak of <b>BDT 67.29 Lakh</b> in October, holding near that level in November at <b>BDT 64.19 Lakh</b>. The <b>Caravan Activation (18 Aug)</b> was the turning point: August grew <b>+74.5%</b> over July and September accelerated another <b>+93.8%</b>. Cumulative gross billing now stands at <b>BDT 230.40 Lakh</b> across 6,336 bills.</p>
   </div>
 
   <!-- KPIs -->
   <div class="kpis">
     <div class="kpi hero">
-      <div class="k-label">Total Gross Billing · August</div>
+      <div class="k-label">Total Gross Billing · Jun–Dec</div>
       <div class="k-value" id="kpiTotal">—</div>
       <div class="k-sub" id="kpiTotalSub">—</div>
     </div>
-    <div class="kpi mute">
-      <div class="k-label">Avg Daily Billing · Before (1–17 Aug)</div>
-      <div class="k-value" id="kpiBefore">—</div>
-      <div class="k-sub">17 days · 260 invoices</div>
+    <div class="kpi">
+      <div class="k-label">Peak Month · Oct 2026</div>
+      <div class="k-value" id="kpiPeak">—</div>
+      <div class="k-sub" id="kpiPeakSub">—</div>
     </div>
     <div class="kpi up">
-      <div class="k-label">Avg Daily Billing · After (18–31 Aug)</div>
-      <div class="k-value" id="kpiAfter">—</div>
-      <div class="k-sub">14 days · 279 invoices</div>
-      <div class="k-delta">▲ Campaign window</div>
+      <div class="k-label">Growth Since Launch</div>
+      <div class="k-value" id="kpiGrowth">—</div>
+      <div class="k-sub">June 3.53 Lakh → October 67.29 Lakh</div>
+      <div class="k-delta">▲ Upward trajectory</div>
     </div>
-    <div class="kpi up">
-      <div class="k-label">Daily Billing Lift</div>
-      <div class="k-value" id="kpiLift">—</div>
-      <div class="k-sub">Post-campaign vs pre-campaign</div>
-      <div class="k-delta">▲ Positive growth</div>
+    <div class="kpi">
+      <div class="k-label">Latest Month · Nov 2026</div>
+      <div class="k-value" id="kpiLatest">—</div>
+      <div class="k-sub" id="kpiLatestSub">—</div>
     </div>
   </div>
 
-  <!-- INCREMENTAL CALLOUT -->
+  <!-- GROWTH CALLOUT -->
   <div class="callout">
-    <div class="big" id="incrBig">BDT 3.30 Lakh</div>
-    <div class="txt">Estimated <b>incremental gross billing</b> generated across the 14-day campaign window (18–31 Aug) — the amount above what the pre-campaign daily run-rate would have produced. This is the campaign's measurable contribution.</div>
+    <div class="big" id="incrBig">19×</div>
+    <div class="txt">Gross billing grew <b>19× from June to October</b> — the Caravan Activation on <b>18 Aug</b> marked the inflection, and average daily billing climbed from <b>BDT 18.6K</b> (Jun) to <b>BDT 217K</b> (Oct).</div>
   </div>
 
-  <!-- HERO CHART -->
+  <!-- MONTHLY GROWTH CHART -->
   <div class="card">
-    <h2>Daily Gross Billing — The Campaign Tipping Point</h2>
-    <p class="desc">Green shading marks the campaign window. Hover any bar for exact figures. The orange line is where the Caravan Activation began.</p>
+    <h2>Monthly Gross Billing — The Growth Trajectory</h2>
+    <p class="desc">Month-by-month gross billing from launch. The amber bar marks the Caravan Activation month. December is through the 14th.</p>
     <div class="toggles" id="toggles">
-      <button class="active" data-metric="bill">Gross Billing</button>
+      <button class="active" data-metric="gross">Gross Billing</button>
+      <button data-metric="net">Net Sales</button>
       <button data-metric="inv">Invoices</button>
-      <button data-metric="ticket">Avg Bill Value</button>
     </div>
     <div class="legend-row">
-      <span><span class="sw" style="background:#94a3b8"></span> Before campaign</span>
-      <span><span class="sw" style="background:#10b981"></span> Campaign window</span>
-      <span><span class="sw" style="background:#0f172a"></span> 7-day average</span>
+      <span><span class="sw" style="background:#0d9488"></span> Monthly total</span>
+      <span><span class="sw" style="background:#f59e0b"></span> Caravan launch month (Aug)</span>
     </div>
     <div class="chart-box tall"><canvas id="heroChart"></canvas></div>
   </div>
 
-  <!-- BEFORE / AFTER + CUMULATIVE -->
+  <!-- MoM GROWTH + CUMULATIVE -->
   <div class="grid-2">
     <div class="card">
-      <h2>Before vs After — Avg Daily Billing</h2>
-      <p class="desc">The single most important comparison: a 46% jump in daily billing once the campaign started.</p>
-      <div class="chart-box"><canvas id="baChart"></canvas></div>
+      <h2>Month-over-Month Growth</h2>
+      <p class="desc">Percentage change in gross billing vs the prior month. December is a partial month.</p>
+      <div class="chart-box"><canvas id="momChart"></canvas></div>
     </div>
     <div class="card">
       <h2>Cumulative Gross Billing</h2>
-      <p class="desc">The line bends upward after 18 Aug — the campaign accelerated the month's growth.</p>
+      <p class="desc">The compounding ramp — each month stacks onto the last.</p>
       <div class="chart-box"><canvas id="cumChart"></canvas></div>
     </div>
   </div>
 
-  <!-- INVOICE CHART -->
+  <!-- DAILY CHART -->
   <div class="card">
-    <h2>Patient Volume — Invoices per Day</h2>
-    <p class="desc">More people walked through the door each day during the campaign, not just higher bills.</p>
-    <div class="chart-box"><canvas id="invChart"></canvas></div>
+    <h2>Daily Gross Billing — The Caravan Milestone</h2>
+    <p class="desc">Daily gross billing across the full period. The dashed orange line marks the Caravan Activation (18 Aug); the dark line is a 7-day moving average.</p>
+    <div class="legend-row">
+      <span><span class="sw" style="background:#0d9488"></span> After caravan</span>
+      <span><span class="sw" style="background:#94a3b8"></span> Before caravan</span>
+      <span><span class="sw" style="background:#0f172a"></span> 7-day average</span>
+      <span><span class="sw" style="background:#f59e0b"></span> Caravan launch</span>
+    </div>
+    <div class="chart-box tall"><canvas id="dailyChart"></canvas></div>
   </div>
 
-  <!-- COMPARISON TABLE -->
+  <!-- MONTHLY TABLE -->
   <div class="card">
-    <h2>The Story in Numbers</h2>
-    <p class="desc">Gross billing, patient volume, and average spend — all up. Comparison uses daily averages for a fair like-for-like view.</p>
-    <table>
-      <thead>
-        <tr><th>Metric</th><th>Before<br>(1–17 Aug)</th><th>After<br>(18–31 Aug)</th><th>Change</th></tr>
-      </thead>
-      <tbody>
-        <tr><td class="metric">Days in period</td><td>17</td><td>14</td><td>—</td></tr>
-        <tr><td class="metric">Gross Billing (total)</td><td>BDT 875,475</td><td class="col-after">BDT 1,050,740</td><td class="up">+20.0%</td></tr>
-        <tr><td class="metric">Avg Daily Gross Billing</td><td>BDT 51,499</td><td class="col-after">BDT 75,053</td><td class="up">+45.7%</td></tr>
-        <tr><td class="metric">Total Invoices</td><td>260</td><td class="col-after">279</td><td class="up">+7.3%</td></tr>
-        <tr><td class="metric">Avg Invoices / Day</td><td>15.3</td><td class="col-after">19.9</td><td class="up">+30.3%</td></tr>
-        <tr><td class="metric">Avg Bill Value / Invoice</td><td>BDT 3,367</td><td class="col-after">BDT 3,766</td><td class="up">+11.8%</td></tr>
-      </tbody>
-    </table>
+    <h2>Monthly Performance</h2>
+    <p class="desc">Gross billing, patient volume, and growth for each month. December reflects the first 14 days.</p>
+    <div class="table-wrap">
+      <table id="monthTable">
+        <thead>
+          <tr><th>Month</th><th>Days</th><th>Bills</th><th>Gross Billing</th><th>Avg / Day</th><th>MoM Growth</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
   </div>
 
   <!-- INSIGHTS -->
   <div class="card">
     <h2>What Management Should Know</h2>
-    <p class="desc">Four takeaways, one message: the Caravan Activation works.</p>
-    <div class="insights">
-      <div class="insight">
-        <div class="num" style="color:var(--emerald-dark)">+45.7%</div>
-        <div class="txt">Average daily gross billing rose from <b>BDT 51,499</b> to <b>BDT 75,053</b> the moment the caravan launched.</div>
-      </div>
-      <div class="insight">
-        <div class="num" style="color:var(--emerald-dark)">+30.3%</div>
-        <div class="txt">Daily patient volume climbed from <b>15.3 to 19.9 invoices/day</b> — the activation is pulling real footfall, not just inflating bills.</div>
-      </div>
-      <div class="insight highlight">
-        <div class="num">BDT 3.30 Lakh</div>
-        <div class="txt">Estimated <b>incremental gross billing</b> over the 14-day window vs the pre-campaign run-rate. Measurable, attributable return.</div>
-      </div>
-      <div class="insight">
-        <div class="num" style="color:var(--amber-dark)">26 Aug</div>
-        <div class="txt">The single biggest day of the month — <b>BDT 1.62 Lakh, 31 invoices</b> — landed squarely inside the campaign window.</div>
-      </div>
-      <div class="insight">
-        <div class="num" style="color:var(--brand-dark)">+11.8%</div>
-        <div class="txt">Average bill value also rose (<b>BDT 3,367 → 3,766</b>), suggesting higher-value packages and services are converting.</div>
-      </div>
-      <div class="insight">
-        <div class="num" style="color:var(--brand-dark)">BDT 22.5 Lakh</div>
-        <div class="txt">If the post-campaign daily run-rate is sustained, a full month projects to <b>~BDT 22.5 Lakh</b> — well above August's actual <b>BDT 19.3 Lakh</b>.</div>
-      </div>
-    </div>
+    <p class="desc">Six takeaways from the first six months.</p>
+    <div class="insights" id="growthInsights"></div>
   </div>
 
   <!-- ============ PART 2: TEST & PROCEDURE BREAKDOWN ============ -->
@@ -404,7 +378,7 @@
     <span class="tag">Part 2</span>
     <div>
       <h2>Test &amp; Procedure Breakdown</h2>
-      <div class="sub">Radiology · Lab · Others · Procedures — revenue by category and test (source: Test &amp; Procedure MIS, Mirpur)</div>
+      <div class="sub">Radiology · Lab · Others · Procedures — revenue by category and test, August 2026 (source: Test &amp; Procedure MIS, Mirpur)</div>
     </div>
   </div>
 
@@ -470,7 +444,7 @@
     <span class="tag">Part 3</span>
     <div>
       <h2>Projected vs Achieved</h2>
-      <div class="sub">Sales target (FY 2026-27) vs actual achieved — August 2026 (source: Target 2026-2027, Daily Sales, Test &amp; Procedure MIS)</div>
+      <div class="sub">Sales target (FY 2026-27) vs actual achieved — August 2026 monthly detail (source: Target 2026-2027, Daily Sales, Test &amp; Procedure MIS)</div>
     </div>
   </div>
 
@@ -483,7 +457,7 @@
     <div class="kpi">
       <div class="k-label">Achieved · Aug 2026</div>
       <div class="k-value" id="paAchieved" style="color:#0d9488">—</div>
-      <div class="k-sub">Gross billing (BDT 1,926,215)</div>
+      <div class="k-sub">Gross billing (BDT 1,945,335)</div>
     </div>
     <div class="kpi up">
       <div class="k-label">Achievement</div>
@@ -499,7 +473,7 @@
 
   <div class="card">
     <h2>Progress to Target</h2>
-    <p class="desc">August target BDT 135.00 Lakh vs achieved BDT 19.26 Lakh.</p>
+    <p class="desc">August target BDT 135.00 Lakh vs achieved BDT 19.45 Lakh.</p>
     <div class="pa-big" id="paProgressLabel" style="color:#0d9488">—</div>
     <div class="progress-track">
       <div class="progress-fill" id="progressFill"></div>
@@ -640,7 +614,7 @@
   </div>
 
   <div class="footer">
-    Source: Daily Sales Report Summary, August 2026 (gross billing = Total Bill, before discounts). Figures in BDT. Caravan Activation launch: 18 August 2026.
+    Source: Daily Sales Report Details, 10 Jun – 14 Dec 2026 (gross billing = Total Billed on net-positive bills, before discounts). Figures in BDT. Caravan Activation launch: 18 August 2026. Parts 2–4 are August 2026 snapshots pending newer MIS exports.
   </div>
 </div>
 
@@ -674,35 +648,94 @@
   });
 })();
 
-const DAILY = [
-  {d:1, inv:22, bill:100920},{d:2, inv:10, bill:33710},{d:3, inv:18, bill:60050},
-  {d:4, inv:12, bill:51440},{d:5, inv:10, bill:18670},{d:6, inv:15, bill:47440},
-  {d:7, inv:8,  bill:11730},{d:8, inv:21, bill:104970},{d:9, inv:16, bill:50580},
-  {d:10,inv:7,  bill:18810},{d:11,inv:25, bill:70800},{d:12,inv:21, bill:90220},
-  {d:13,inv:11, bill:30025},{d:14,inv:14, bill:34840},{d:15,inv:15, bill:39190},
-  {d:16,inv:13, bill:49500},{d:17,inv:22, bill:62580},
-  {d:18,inv:9,  bill:44320},{d:19,inv:16, bill:43240},{d:20,inv:12, bill:30925},
-  {d:21,inv:19, bill:82440},{d:22,inv:17, bill:73570},{d:23,inv:9,  bill:41220},
-  {d:24,inv:11, bill:55460},{d:25,inv:19, bill:61030},{d:26,inv:31, bill:162005},
-  {d:27,inv:26, bill:131250},{d:28,inv:29, bill:98160},{d:29,inv:44, bill:100200},
-  {d:30,inv:23, bill:66720},{d:31,inv:14, bill:60200}
+const MONTHS = [
+  {m:'Jun', label:'Jun 2026', days:19, inv:111, gross:352590, net:280239},
+  {m:'Jul', label:'Jul 2026', days:31, inv:347, gross:1114565, net:879235},
+  {m:'Aug', label:'Aug 2026', days:31, inv:542, gross:1945335, net:1469938},
+  {m:'Sep', label:'Sep 2026', days:30, inv:1046, gross:3769980, net:3034072},
+  {m:'Oct', label:'Oct 2026', days:31, inv:1956, gross:6728655, net:5657864},
+  {m:'Nov', label:'Nov 2026', days:30, inv:1670, gross:6419344, net:5270474},
+  {m:'Dec', label:'Dec 2026*', days:14, inv:664, gross:2709165, net:2213915}
 ];
-const START = 18; // campaign launch day
+const CARAVAN = 'Aug 18';        // Caravan Activation launch day (milestone)
+const CARAVAN_MONTH = 'Aug';
 
-const labels = DAILY.map(x => x.d);
-const bills  = DAILY.map(x => x.bill);
-const invs   = DAILY.map(x => x.inv);
-const tickets= DAILY.map(x => Math.round(x.bill / x.inv));
+const DAILY = [
+  {d:'Jun 10', inv:1, gross:2870},{d:'Jun 11', inv:4, gross:7260},{d:'Jun 13', inv:4, gross:8530},
+  {d:'Jun 14', inv:8, gross:31820},{d:'Jun 15', inv:5, gross:11670},{d:'Jun 16', inv:8, gross:20150},
+  {d:'Jun 17', inv:8, gross:27250},{d:'Jun 18', inv:3, gross:11560},{d:'Jun 20', inv:12, gross:40342},
+  {d:'Jun 21', inv:4, gross:8812},{d:'Jun 22', inv:11, gross:34206},{d:'Jun 23', inv:4, gross:25658},
+  {d:'Jun 24', inv:6, gross:15730},{d:'Jun 25', inv:5, gross:15144},{d:'Jun 26', inv:4, gross:9046},
+  {d:'Jun 27', inv:6, gross:21903},{d:'Jun 28', inv:6, gross:15691},{d:'Jun 29', inv:4, gross:14148},
+  {d:'Jun 30', inv:8, gross:30800},
+  {d:'Jul 1', inv:10, gross:34390},{d:'Jul 2', inv:3, gross:14790},{d:'Jul 3', inv:9, gross:30390},
+  {d:'Jul 4', inv:11, gross:43040},{d:'Jul 5', inv:12, gross:30030},{d:'Jul 6', inv:3, gross:9360},
+  {d:'Jul 7', inv:8, gross:25140},{d:'Jul 8', inv:8, gross:22000},{d:'Jul 9', inv:12, gross:19530},
+  {d:'Jul 10', inv:6, gross:16030},{d:'Jul 11', inv:10, gross:28370},{d:'Jul 12', inv:10, gross:24800},
+  {d:'Jul 13', inv:6, gross:16860},{d:'Jul 14', inv:4, gross:18015},{d:'Jul 15', inv:5, gross:15300},
+  {d:'Jul 16', inv:14, gross:33230},{d:'Jul 17', inv:15, gross:81855},{d:'Jul 18', inv:18, gross:52820},
+  {d:'Jul 19', inv:9, gross:43460},{d:'Jul 20', inv:10, gross:41950},{d:'Jul 21', inv:16, gross:51750},
+  {d:'Jul 22', inv:9, gross:26370},{d:'Jul 23', inv:10, gross:41990},{d:'Jul 24', inv:11, gross:45550},
+  {d:'Jul 25', inv:14, gross:30620},{d:'Jul 26', inv:20, gross:84020},{d:'Jul 27', inv:20, gross:39260},
+  {d:'Jul 28', inv:16, gross:60060},{d:'Jul 29', inv:20, gross:57580},{d:'Jul 30', inv:18, gross:60475},
+  {d:'Jul 31', inv:10, gross:15530},
+  {d:'Aug 1', inv:22, gross:100920},{d:'Aug 2', inv:10, gross:33710},{d:'Aug 3', inv:18, gross:60050},
+  {d:'Aug 4', inv:12, gross:51440},{d:'Aug 5', inv:10, gross:18670},{d:'Aug 6', inv:15, gross:47440},
+  {d:'Aug 7', inv:8, gross:11730},{d:'Aug 8', inv:21, gross:104970},{d:'Aug 9', inv:16, gross:50580},
+  {d:'Aug 10', inv:7, gross:18810},{d:'Aug 11', inv:25, gross:70800},{d:'Aug 12', inv:21, gross:90220},
+  {d:'Aug 13', inv:11, gross:30025},{d:'Aug 14', inv:14, gross:34840},{d:'Aug 15', inv:15, gross:39190},
+  {d:'Aug 16', inv:13, gross:49500},{d:'Aug 17', inv:21, gross:55580},{d:'Aug 18', inv:9, gross:44320},
+  {d:'Aug 19', inv:16, gross:43240},{d:'Aug 20', inv:11, gross:29475},{d:'Aug 21', inv:19, gross:82440},
+  {d:'Aug 22', inv:16, gross:69970},{d:'Aug 23', inv:9, gross:41220},{d:'Aug 24', inv:11, gross:55460},
+  {d:'Aug 25', inv:19, gross:61030},{d:'Aug 26', inv:31, gross:162005},{d:'Aug 27', inv:26, gross:131250},
+  {d:'Aug 28', inv:29, gross:98160},{d:'Aug 29', inv:44, gross:100200},{d:'Aug 30', inv:22, gross:64220},
+  {d:'Aug 31', inv:21, gross:93870},
+  {d:'Sep 1', inv:17, gross:54380},{d:'Sep 2', inv:19, gross:98880},{d:'Sep 3', inv:10, gross:44310},
+  {d:'Sep 4', inv:22, gross:61020},{d:'Sep 5', inv:29, gross:149970},{d:'Sep 6', inv:24, gross:83950},
+  {d:'Sep 7', inv:21, gross:81830},{d:'Sep 8', inv:24, gross:91800},{d:'Sep 9', inv:24, gross:83210},
+  {d:'Sep 10', inv:20, gross:64420},{d:'Sep 11', inv:20, gross:66690},{d:'Sep 12', inv:37, gross:167410},
+  {d:'Sep 13', inv:33, gross:150510},{d:'Sep 14', inv:31, gross:83830},{d:'Sep 15', inv:21, gross:95870},
+  {d:'Sep 16', inv:42, gross:142510},{d:'Sep 17', inv:27, gross:120320},{d:'Sep 18', inv:30, gross:80500},
+  {d:'Sep 19', inv:51, gross:140850},{d:'Sep 20', inv:47, gross:178770},{d:'Sep 21', inv:60, gross:163840},
+  {d:'Sep 22', inv:44, gross:135490},{d:'Sep 23', inv:48, gross:169720},{d:'Sep 24', inv:43, gross:171935},
+  {d:'Sep 25', inv:32, gross:163860},{d:'Sep 26', inv:75, gross:297480},{d:'Sep 27', inv:52, gross:175240},
+  {d:'Sep 28', inv:51, gross:155410},{d:'Sep 29', inv:43, gross:140080},{d:'Sep 30', inv:49, gross:155895},
+  {d:'Oct 1', inv:52, gross:201785},{d:'Oct 2', inv:47, gross:151600},{d:'Oct 3', inv:75, gross:205960},
+  {d:'Oct 4', inv:66, gross:208305},{d:'Oct 5', inv:57, gross:168595},{d:'Oct 6', inv:50, gross:138830},
+  {d:'Oct 7', inv:51, gross:155100},{d:'Oct 8', inv:68, gross:211140},{d:'Oct 9', inv:72, gross:192550},
+  {d:'Oct 10', inv:66, gross:269540},{d:'Oct 11', inv:76, gross:304595},{d:'Oct 12', inv:54, gross:180540},
+  {d:'Oct 13', inv:66, gross:171500},{d:'Oct 14', inv:66, gross:261490},{d:'Oct 15', inv:56, gross:197820},
+  {d:'Oct 16', inv:47, gross:157040},{d:'Oct 17', inv:68, gross:278235},{d:'Oct 18', inv:73, gross:295100},
+  {d:'Oct 19', inv:68, gross:260220},{d:'Oct 20', inv:75, gross:241205},{d:'Oct 21', inv:47, gross:180130},
+  {d:'Oct 22', inv:68, gross:207405},{d:'Oct 23', inv:47, gross:97755},{d:'Oct 24', inv:89, gross:333450},
+  {d:'Oct 25', inv:69, gross:253760},{d:'Oct 26', inv:70, gross:333420},{d:'Oct 27', inv:59, gross:234325},
+  {d:'Oct 28', inv:67, gross:216600},{d:'Oct 29', inv:67, gross:221570},{d:'Oct 30', inv:50, gross:154445},
+  {d:'Oct 31', inv:70, gross:244645},
+  {d:'Nov 1', inv:60, gross:212295},{d:'Nov 2', inv:59, gross:236335},{d:'Nov 3', inv:64, gross:179650},
+  {d:'Nov 4', inv:53, gross:167690},{d:'Nov 5', inv:50, gross:225425},{d:'Nov 6', inv:51, gross:164920},
+  {d:'Nov 7', inv:76, gross:319380},{d:'Nov 8', inv:44, gross:150720},{d:'Nov 9', inv:59, gross:243740},
+  {d:'Nov 10', inv:61, gross:278130},{d:'Nov 11', inv:50, gross:155660},{d:'Nov 12', inv:47, gross:165005},
+  {d:'Nov 13', inv:34, gross:114945},{d:'Nov 14', inv:75, gross:259615},{d:'Nov 15', inv:68, gross:294180},
+  {d:'Nov 16', inv:70, gross:322050},{d:'Nov 17', inv:54, gross:188563},{d:'Nov 18', inv:57, gross:222490},
+  {d:'Nov 19', inv:42, gross:113230},{d:'Nov 20', inv:25, gross:77850},{d:'Nov 21', inv:58, gross:216470},
+  {d:'Nov 22', inv:58, gross:261250},{d:'Nov 23', inv:62, gross:248770},{d:'Nov 24', inv:56, gross:207388},
+  {d:'Nov 25', inv:37, gross:150375},{d:'Nov 26', inv:49, gross:206400},{d:'Nov 27', inv:51, gross:208717},
+  {d:'Nov 28', inv:78, gross:301850},{d:'Nov 29', inv:54, gross:186000},{d:'Nov 30', inv:68, gross:340250},
+  {d:'Dec 1', inv:52, gross:192100},{d:'Dec 2', inv:42, gross:176435},{d:'Dec 3', inv:35, gross:161360},
+  {d:'Dec 4', inv:35, gross:143230},{d:'Dec 5', inv:75, gross:341210},{d:'Dec 6', inv:42, gross:152020},
+  {d:'Dec 7', inv:46, gross:196855},{d:'Dec 8', inv:35, gross:111280},{d:'Dec 9', inv:41, gross:159880},
+  {d:'Dec 10', inv:51, gross:213630},{d:'Dec 11', inv:48, gross:147590},{d:'Dec 12', inv:81, gross:430355},
+  {d:'Dec 13', inv:52, gross:193285},{d:'Dec 14', inv:29, gross:89935}
+];
+const dailyLabels = DAILY.map(x => x.d);
+const dailyGross  = DAILY.map(x => x.gross);
 
-const before = DAILY.filter(x => x.d < START);
-const after  = DAILY.filter(x => x.d >= START);
-const sum = a => a.reduce((s,v)=>s+v,0);
-const bBill = sum(before.map(x=>x.bill)), bInv = sum(before.map(x=>x.inv));
-const aBill = sum(after.map(x=>x.bill)),  aInv = sum(after.map(x=>x.inv));
-const totalBill = bBill + aBill, totalInv = bInv + aInv;
-const bDaily = bBill/before.length, aDaily = aBill/after.length;
-const lift = ((aDaily - bDaily)/bDaily)*100;
-const incremental = aBill - (bDaily * after.length);
+const TOT_GROSS = MONTHS.reduce((s,m)=>s+m.gross,0);  // 23,039,634
+const TOT_INV   = MONTHS.reduce((s,m)=>s+m.inv,0);    // 6,336
+const TOT_DAYS  = MONTHS.reduce((s,m)=>s+m.days,0);   // 186
+const peak  = MONTHS.reduce((a,b)=> b.gross>a.gross?b:a);
+const first = MONTHS[0];
+const growthX = peak.gross / first.gross;             // 19.1x
 
 /* ---------- formatting helpers ---------- */
 const money = v => 'BDT ' + Math.round(v).toLocaleString('en-US');
@@ -710,12 +743,14 @@ const lakh  = v => (v/100000).toLocaleString('en-US',{minimumFractionDigits:2, m
 const pct   = v => (v>=0?'+':'') + v.toFixed(1) + '%';
 
 /* ---------- KPI injection ---------- */
-document.getElementById('kpiTotal').innerHTML  = lakh(totalBill) + ' <span class="unit">Lakh</span>';
-document.getElementById('kpiTotalSub').textContent = money(totalBill) + ' · ' + totalInv + ' invoices';
-document.getElementById('kpiBefore').innerHTML = money(bDaily).replace('BDT ','') + ' <span class="unit">BDT</span>';
-document.getElementById('kpiAfter').innerHTML  = money(aDaily).replace('BDT ','') + ' <span class="unit">BDT</span>';
-document.getElementById('kpiLift').innerHTML  = pct(lift);
-document.getElementById('incrBig').textContent = 'BDT ' + lakh(incremental) + ' Lakh';
+document.getElementById('kpiTotal').innerHTML   = lakh(TOT_GROSS) + ' <span class="unit">Lakh</span>';
+document.getElementById('kpiTotalSub').textContent = money(TOT_GROSS) + ' · ' + TOT_INV.toLocaleString('en-US') + ' bills · ' + TOT_DAYS + ' days';
+document.getElementById('kpiPeak').innerHTML    = lakh(peak.gross) + ' <span class="unit">Lakh</span>';
+document.getElementById('kpiPeakSub').textContent = peak.m + ' 2026 · ' + peak.inv.toLocaleString('en-US') + ' bills';
+document.getElementById('kpiGrowth').innerHTML  = growthX.toFixed(1) + '<span class="unit">×</span>';
+document.getElementById('kpiLatest').innerHTML  = lakh(MONTHS[5].gross) + ' <span class="unit">Lakh</span>';
+document.getElementById('kpiLatestSub').textContent = 'Nov 2026 · -4.6% vs Oct';
+document.getElementById('incrBig').textContent = Math.round(growthX) + '×';
 
 /* ---------- shared chart defaults ---------- */
 Chart.defaults.font.family = "'Inter',sans-serif";
@@ -734,69 +769,34 @@ function movingAvg(arr, k=7){
   });
 }
 
-/* custom plugin: shade campaign window + draw start line */
-const campaignZone = {
-  id:'campaignZone',
-  beforeDatasetsDraw(chart){
-    const {ctx, chartArea} = chart;
-    if(!chartArea) return;
-    // Only draw the campaign zone on the full 31-day daily charts (skip the Before/After summary chart)
-    if(!chart.data || !chart.data.labels || chart.data.labels.length < START) return;
-    const meta = chart.getDatasetMeta(0);
-    if(!meta || !meta.data || meta.data.length < START) return;
-    const idx = DAILY.findIndex(x=>x.d===START);
-    if(idx < 1 || !meta.data[idx-1] || !meta.data[idx]) return;
-    const xBefore = meta.data[idx-1].x, xAfter = meta.data[idx].x;
-    const lineX = (xBefore + xAfter)/2;
-    ctx.save();
-    ctx.fillStyle = 'rgba(16,185,129,0.07)';
-    ctx.fillRect(lineX, chartArea.top, chartArea.right-lineX, chartArea.bottom-chartArea.top);
-    ctx.strokeStyle = '#f59e0b';
-    ctx.lineWidth = 2;
-    ctx.setLineDash([6,5]);
-    ctx.beginPath();
-    ctx.moveTo(lineX, chartArea.top);
-    ctx.lineTo(lineX, chartArea.bottom);
-    ctx.stroke();
-    ctx.setLineDash([]);
-    ctx.fillStyle = '#b45309';
-    ctx.font = 'bold 11px Inter, sans-serif';
-    ctx.textAlign = 'left';
-    ctx.fillText('Campaign starts · 18 Aug', lineX+7, chartArea.top+15);
-    ctx.restore();
-  }
-};
-Chart.register(campaignZone);
-
-/* ---------- HERO CHART (with toggle) ---------- */
-const barColor = d => d >= START ? '#10b981' : '#94a3b8';
+/* ---------- MONTHLY GROWTH HERO (with toggle) ---------- */
+const mLabel = MONTHS.map(x=>x.m);
 const metrics = {
-  bill:   {label:'Gross Billing', y:'Gross Billing (BDT)', data:bills,   money:true},
-  inv:    {label:'Invoices',     y:'Invoices per Day',    data:invs,    money:false},
-  ticket: {label:'Avg Bill Value',y:'Avg Bill Value (BDT)',data:tickets,money:true}
+  gross: {label:'Gross Billing', y:'Gross Billing (BDT)', data:MONTHS.map(x=>x.gross), money:true},
+  net:   {label:'Net Sales',     y:'Net Sales (BDT)',     data:MONTHS.map(x=>x.net),   money:true},
+  inv:   {label:'Invoices',      y:'Invoices per Month',  data:MONTHS.map(x=>x.inv),   money:false}
 };
-let activeMetric = 'bill';
-const heroCtx = document.getElementById('heroChart').getContext('2d');
-const hero = new Chart(heroCtx, {
+let activeMetric = 'gross';
+
+const hero = new Chart(document.getElementById('heroChart'), {
   type:'bar',
   data:{
-    labels,
-    datasets:[
-      {label:'Daily', data:bills, backgroundColor:DAILY.map(x=>barColor(x.d)),
-       borderRadius:4, borderSkipped:false, order:2},
-      {label:'7-day avg', data:movingAvg(bills), type:'line', borderColor:'#0f172a',
-       borderWidth:2, pointRadius:0, tension:.35, order:1}
-    ]
+    labels:mLabel,
+    datasets:[{
+      data:metrics.gross.data,
+      backgroundColor:MONTHS.map(x=>x.m===CARAVAN_MONTH ? '#f59e0b' : '#0d9488'),
+      borderRadius:6, borderSkipped:false
+    }]
   },
   options:{
     responsive:true, maintainAspectRatio:false,
     scales:{
-      x:{grid:{display:false}, ticks:{maxTicksLimit:16, font:{size:11}}},
+      x:{grid:{display:false}, ticks:{font:{size:12, weight:'600'}}},
       y:{beginAtZero:true, grid:{color:'#eef1f5'},
-         ticks:{callback:v=> v>=1000 ? (v/1000)+'k' : v, font:{size:11}}}
+         ticks:{callback:v=> v>=1000000 ? (v/1000000)+'M' : (v>=100000?(v/100000)+'L':v), font:{size:11}}}
     },
     plugins:{
-      tooltip:{callbacks:{label:c=> (c.dataset.type==='line'?'7-day avg · ':'') + (metrics[activeMetric].money?money(c.parsed.y):c.parsed.y)}}
+      tooltip:{callbacks:{label:c=> ' ' + (metrics[activeMetric].money ? money(c.parsed.y) : c.parsed.y + ' invoices')}}
     }
   }
 });
@@ -806,86 +806,151 @@ document.getElementById('toggles').addEventListener('click', e=>{
   activeMetric = btn.dataset.metric;
   document.querySelectorAll('#toggles button').forEach(b=>b.classList.toggle('active', b===btn));
   const m = metrics[activeMetric];
-  const data = m.data;
-  hero.data.datasets[0].data = data;
-  hero.data.datasets[0].backgroundColor = DAILY.map(x=>barColor(x.d));
-  hero.data.datasets[1].data = movingAvg(data);
+  hero.data.datasets[0].data = m.data;
   hero.options.scales.y.title = {display:true, text:m.y, font:{size:12, weight:'600'}};
   hero.update();
 });
 
-/* ---------- BEFORE vs AFTER ---------- */
-new Chart(document.getElementById('baChart'), {
+/* ---------- MONTH-OVER-MONTH GROWTH ---------- */
+const momData = MONTHS.map((m,i)=> i===0 ? null : (m.gross - MONTHS[i-1].gross)/MONTHS[i-1].gross*100);
+new Chart(document.getElementById('momChart'), {
   type:'bar',
   data:{
-    labels:['Before (1–17 Aug)','After (18–31 Aug)'],
+    labels:mLabel,
     datasets:[{
-      data:[bDaily, aDaily],
-      backgroundColor:['#94a3b8','#10b981'],
-      borderRadius:8, borderSkipped:false, barThickness:90
+      data:momData,
+      backgroundColor:momData.map(v=> v==null ? '#e5e9f0' : (v>=0 ? '#10b981' : '#ef4444')),
+      borderRadius:6, borderSkipped:false
     }]
   },
   options:{
     responsive:true, maintainAspectRatio:false,
     scales:{
       x:{grid:{display:false}},
-      y:{beginAtZero:true, grid:{color:'#eef1f5'}, ticks:{callback:v=> v>=1000 ? (v/1000)+'k' : v}}
+      y:{beginAtZero:true, grid:{color:'#eef1f5'}, ticks:{callback:v=>v+'%'}}
     },
     plugins:{
-      tooltip:{callbacks:{label:c=> 'Avg daily · ' + money(c.parsed.y)}},
-      legend:{display:false}
+      tooltip:{callbacks:{label:c=> c.parsed.y==null ? 'First month (baseline)' : ' ' + pct(c.parsed.y) + ' vs prior month'}}
     }
   }
 });
 
 /* ---------- CUMULATIVE ---------- */
-let cum = [], run = 0;
-bills.forEach(v => { run += v; cum.push(run); });
+let cumArr = [], run = 0;
+MONTHS.forEach(m => { run += m.gross; cumArr.push(run); });
 new Chart(document.getElementById('cumChart'), {
   type:'line',
   data:{
-    labels,
+    labels:mLabel,
     datasets:[{
-      data:cum, borderColor:'#0d9488', backgroundColor:'rgba(13,148,136,.08)',
-      fill:true, borderWidth:2.5, pointRadius:2, pointHoverRadius:5, tension:.3
+      data:cumArr, borderColor:'#0d9488', backgroundColor:'rgba(13,148,136,.08)',
+      fill:true, borderWidth:2.5, pointRadius:3, pointHoverRadius:5, tension:.3
     }]
   },
   options:{
     responsive:true, maintainAspectRatio:false,
     scales:{
-      x:{grid:{display:false}, ticks:{maxTicksLimit:12, font:{size:11}}},
+      x:{grid:{display:false}},
       y:{beginAtZero:true, grid:{color:'#eef1f5'},
-         ticks:{callback:v=> v>=100000 ? (v/100000)+'L' : (v>=1000?(v/1000)+'k':v)}}
+         ticks:{callback:v=> v>=1000000 ? (v/1000000)+'M' : (v>=100000?(v/100000)+'L':v)}}
     },
     plugins:{tooltip:{callbacks:{label:c=> 'Cumulative · ' + money(c.parsed.y)}}}
   }
 });
 
-/* ---------- INVOICE CHART with avg lines ---------- */
-const invBar = new Chart(document.getElementById('invChart'), {
+/* ---------- DAILY CHART with caravan marker ---------- */
+const caravanIdx = DAILY.findIndex(x=>x.d===CARAVAN);
+const caravanMarker = {
+  id:'caravanMarker',
+  afterDatasetsDraw(chart){
+    const meta = chart.getDatasetMeta(0);
+    if(!meta || !meta.data || !meta.data[caravanIdx]) return;
+    const {ctx, chartArea} = chart;
+    if(!chartArea) return;
+    const x = meta.data[caravanIdx].x;
+    ctx.save();
+    ctx.strokeStyle = '#f59e0b';
+    ctx.lineWidth = 2;
+    ctx.setLineDash([6,5]);
+    ctx.beginPath();
+    ctx.moveTo(x, chartArea.top);
+    ctx.lineTo(x, chartArea.bottom);
+    ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.fillStyle = '#b45309';
+    ctx.font = 'bold 11px Inter, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText('Caravan · 18 Aug', x, chartArea.top+14);
+    ctx.restore();
+  }
+};
+const dailyChart = new Chart(document.getElementById('dailyChart'), {
   type:'bar',
   data:{
-    labels,
-    datasets:[{
-      data:invs, backgroundColor:DAILY.map(x=>barColor(x.d)),
-      borderRadius:4, borderSkipped:false, order:2
-    },
-    {label:'Before avg', data:labels.map((d,i)=> d<START ? bInv/before.length : null),
-     type:'line', borderColor:'#94a3b8', borderDash:[6,5], borderWidth:1.5, pointRadius:0, order:1},
-    {label:'After avg', data:labels.map((d,i)=> d>=START ? aInv/after.length : null),
-     type:'line', borderColor:'#059669', borderDash:[6,5], borderWidth:2, pointRadius:0, order:1}]
+    labels:dailyLabels,
+    datasets:[
+      {type:'bar', label:'Daily', data:dailyGross,
+       backgroundColor:DAILY.map((x,i)=> i>=caravanIdx ? '#0d9488' : '#94a3b8'),
+       borderRadius:2, borderSkipped:false, order:2},
+      {type:'line', label:'7-day avg', data:movingAvg(dailyGross),
+       borderColor:'#0f172a', borderWidth:2, pointRadius:0, tension:.35, order:1}
+    ]
   },
   options:{
     responsive:true, maintainAspectRatio:false,
     scales:{
-      x:{grid:{display:false}, ticks:{maxTicksLimit:16, font:{size:11}}},
-      y:{beginAtZero:true, grid:{color:'#eef1f5'}, ticks:{precision:0}}
+      x:{grid:{display:false}, ticks:{maxTicksLimit:12, font:{size:10}}},
+      y:{beginAtZero:true, grid:{color:'#eef1f5'}, ticks:{callback:v=> v>=1000?(v/1000)+'k':v, font:{size:10}}}
     },
     plugins:{
-      tooltip:{filter:i=> i.datasetIndex===0, callbacks:{label:c=> c.parsed.y + ' invoices'}}
+      tooltip:{callbacks:{title:items=> items[0].label, label:c=> (c.dataset.type==='line'?'7-day avg · ':'') + money(c.parsed.y)}}
     }
-  }
+  },
+  plugins:[caravanMarker]
 });
+
+/* ---------- MONTHLY TABLE ---------- */
+(function(){
+  const rows = MONTHS.map((m,i)=>{
+    const isPeak = m.gross === peak.gross;
+    let mom, momCls = '';
+    if(i===0){ mom = '—'; }
+    else if(m.m==='Dec'){ mom = 'n/a (partial)'; }
+    else {
+      const chg = (m.gross - MONTHS[i-1].gross)/MONTHS[i-1].gross*100;
+      mom = pct(chg);
+      momCls = chg>=0 ? ' class="up"' : ' style="color:#b91c1c;font-weight:800"';
+    }
+    return `<tr${isPeak?' class="total-row"':''}>
+      <td class="metric">${m.label}</td>
+      <td>${m.days}</td>
+      <td>${m.inv.toLocaleString('en-US')}</td>
+      <td class="hi">${money(m.gross)}</td>
+      <td>${money(m.gross/m.days)}</td>
+      <td${momCls}>${mom}</td>
+    </tr>`;
+  }).join('');
+  document.querySelector('#monthTable tbody').innerHTML = rows;
+})();
+
+/* ---------- GROWTH INSIGHTS ---------- */
+(function(){
+  const oct = MONTHS[4], jun = MONTHS[0], nov = MONTHS[5], jul = MONTHS[1];
+  document.getElementById('growthInsights').innerHTML = [
+    `<div class="insight highlight"><div class="num">19×</div>
+      <div class="txt">Gross billing grew <b>19× from June (BDT 3.53 Lakh) to October (BDT 67.29 Lakh)</b> — five months of near-relentless expansion.</div></div>`,
+    `<div class="insight"><div class="num" style="color:var(--amber-dark)">18 Aug</div>
+      <div class="txt">The <b>Caravan Activation</b> was the inflection point: August jumped <b>+74.5%</b> over July, then September accelerated another <b>+93.8%</b>.</div></div>`,
+    `<div class="insight"><div class="num" style="color:var(--brand-dark)">BDT 2.17 L</div>
+      <div class="txt">Average <b>daily</b> billing climbed from <b>BDT 18.6K</b> (Jun) to <b>BDT 217K</b> (Oct) — an <b>11.7×</b> rise in daily throughput.</div></div>`,
+    `<div class="insight"><div class="num">${lakh(oct.gross)} L</div>
+      <div class="txt">October was the <b>peak month</b> — <b>${oct.inv.toLocaleString('en-US')} bills</b>, ${lakh(oct.gross)} Lakh gross.</div></div>`,
+    `<div class="insight"><div class="num" style="color:var(--brand-dark)">-4.6%</div>
+      <div class="txt">November <b>held the line</b> at BDT 64.19 Lakh (-4.6% vs Oct) — growth has settled into a stable, much higher base.</div></div>`,
+    `<div class="insight"><div class="num" style="color:var(--amber-dark)">15.0%</div>
+      <div class="txt">Cumulative gross (BDT 230.40 Lakh) is <b>15.0% of the FY 2026-27 target</b> (BDT 1,538 Lakh) — strong trajectory, but a steep ramp still ahead.</div></div>`
+  ].join('');
+})();
 /* ================= PART 2: TEST & PROCEDURE BREAKDOWN ================= */
 const TEST_CATS = [
   {key:'Radiology', color:'#0ea5e9'},
@@ -1118,7 +1183,7 @@ renderAll();
 /* ================= PART 3: PROJECTED vs ACHIEVED ================= */
 const MONTH_TARGET = 13500000;       // Aug 2026 sales target (BDT)
 const FY_TARGET = 153800000;         // FY 2026-27 sales target (BDT)
-const ACH_GROSS = totalBill;         // Aug achieved gross billing = 1,926,215
+const ACH_GROSS = 1945335;           // Aug achieved gross billing (net-positive bills)
 
 const SERVICE_LINES = [
   {key:'Laboratory', color:'#8b5cf6', target:7500000, achieved:937286},
